@@ -14,7 +14,7 @@ button{min-height:44px;padding:8px 14px;border:0;border-radius:12px;background:#
 <div id="bar" hidden><img src="icon-192.png" alt=""><p id="how"></p><button id="yes" hidden>설치</button><button id="no">닫기</button></div>
 <iframe id="app" title="우리집 학원 시간표" allow="clipboard-write" hidden></iframe>
 <div id="need" hidden><img src="icon-192.png" alt=""><h1>주소를 넣어 주세요</h1><p>config.js 파일의 APP_URL에 앱스 스크립트 웹앱 주소를 붙여 넣으면 시간표가 열립니다.</p></div>
-<script src="config.js"></script>
+<script src="config.js?v=2"></script>
 <script>
 const $=i=>document.getElementById(i),url=typeof APP_URL==='string'?APP_URL.trim():'';
 if(/^https:\/\/script\.google\.com\/.+\/exec$/.test(url)){$('app').src=url+'?app=1';$('app').hidden=false}else $('need').hidden=false;
